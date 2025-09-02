@@ -1,0 +1,5 @@
+aiogram>=3.20.0
+langchain>=0.3.25
+langchain-openai>=0.3.18
+langchain-core>=0.3.61
+dotenv>=0.9.9
